@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+header{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 93.3%;
+    padding: 0 40px 0 40px;
+}
+header img{
+    height: 30px;
+    width: 100px;
+}
+.content{
+    height:650px;
+    width: 99.5%;
+    text-align: center;
+}
+.uh{
+    margin-top: 50px;
+}
+.profile{
+    margin-top: 10px;
+    font-size: 35px;
+}
+.content p{
+    margin-top: 13px;
+    color: rgb(132, 131, 131);
+    font-size: 18px;
+}
+.img{
+    margin-top: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.star-1{
+    position: relative;
+    top: -80px;
+}
+.star-3{
+    margin-top: -100px;
+    margin-left: -20px;
+}
+
+.img-1{
+    height: 300px;
+    width: 150px;
+    
+}
+.img-2{
+    height: 220px;
+    width: 350px;
+
+}
+.img-3{
+    height: 170px;
+    width: 150px;
+}
+.page{
+    font-size: 20px;
+    color: rgb(105, 104, 104);
+}
+a{
+ color: rgb(105, 103, 103);
+ font-size: 18px;
+}
+.art{
+    width: 200px;
+    margin-left: 84%;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+
+@media (max-width: 415px){
+
+    header{
+        width: 90%;
+        padding: 0 15px;
+
+    }
+
+    header img{
+        width: 80px;
+        height: 25px;
+
+    }
+
+    .profile{
+        font-size: 28px;
+    }
+
+    .content p{
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    .img{
+        margin-top: 60px;
+        gap: 20px;
+    }
+
+    .img-1,
+    .img-2,
+    .img-3{
+        width: 70%;
+        height: auto;
+    }
+  .star-1{
+  position: relative;
+  left: 70px;
+  top: 0;
+  top: -40px;
+  }
+    
+    .star-3{
+        margin-left: -80px;
+        margin-top: -20px;
+    }
+
+    .art{
+        margin-left: 0;
+        text-align: center;
+        margin-top: 10px;
+        width: 90%;
+    }
+
+    .page{
+        font-size: 16px;
+    }
+    
+
+    a{
+        font-size: 16px;
+    }
+}
